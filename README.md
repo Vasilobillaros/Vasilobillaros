@@ -52,13 +52,6 @@ A hands-on project that processes US flight delay data through **Bronze, Silver,
 - **MSc, Business Mathematics** - Athens University of Economics and Business
 - **BSc, Mathematics** - National and Kapodistrian University of Athens
 
-## Quick-reference notes
-
-- [DP-600 practice assessment](https://github.com/Vasilobillaros/Vasilis-Panagopoulos/blob/main/Practice%20Assessment%20for%20Exam%20DP-600.md)
-- [Git and Linux cheatsheet](https://github.com/Vasilobillaros/Vasilis-Panagopoulos/blob/main/Git-Basics-Cheatsheet.md)
-- [JSON in Python cheatsheet](https://github.com/Vasilobillaros/Vasilis-Panagopoulos/blob/main/json-cheatsheet.md)
-- [Python regex cheatsheet](https://github.com/Vasilobillaros/Vasilis-Panagopoulos/blob/main/regex-cheatsheet.md)
-
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/vasilis-panagopoulos/)
