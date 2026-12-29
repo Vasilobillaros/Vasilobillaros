@@ -1,6 +1,6 @@
 # Vasilis Panagopoulos
 
-**Senior Data Engineer | Business Intelligence Consultant**
+**Senior Business Intelligence Consultant**
 
 I have 13+ years of experience across data, analytics, and business intelligence in banking, travel, insurance, gaming, aviation, and manufacturing. I build and modernize data warehouses, ETL pipelines, semantic models, and reporting solutions using SQL, Microsoft Fabric, Power BI, SQL Server, and Python. I translate business requirements into reliable data solutions and actionable insights.
 
